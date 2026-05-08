@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Shunpu";
+  src: url("https://cdn.jsdelivr.net/gh/M-max1116/font1116/Ver1.01_Shunpu_Regular.ttf");
+}
+
+.name,
+.time,
+.message {
+  font-family: "Shunpu" !important;
+}
